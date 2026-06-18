@@ -1,5 +1,5 @@
 # Bell_Circuit_Simulator
-Task for phoneix induction for the quantum team
+Task for phoenix induction for the quantum team
 
 This simulator represents quantum states as state vectors and handles transformations via Kronecker padding and matrix multiplications.
 
